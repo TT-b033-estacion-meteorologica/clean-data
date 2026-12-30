@@ -13,13 +13,13 @@ ubicada en ESCOM, IPN, Ciudad de México, y publicados diariamente.
 | Resolución temporal | cada 15 minutos |
 | Registros esperados por día | 96 (la mayoría de los días completos tiene 95) |
 | Datos disponibles desde | 2026-04-19 |
-| Última actualización | 2026-12-23 |
+| Última actualización | 2026-12-29 |
 | Licencia | CC BY 4.0 |
 | Norma de metadatos | NTM-INEGI 2024 (2.0) |
 
 ## Completitud de los datos
 
-Del 2026-04-19 al 2026-12-22: 236 de 248 días con datos (95.2 %) y 22121 de 23808 registros esperados (92.9 %).
+Del 2026-04-19 al 2026-12-28: 242 de 254 días con datos (95.3 %) y 22696 de 24384 registros esperados (93.1 %).
 
 ## Estructura del repositorio
 
